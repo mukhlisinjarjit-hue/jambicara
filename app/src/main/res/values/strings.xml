@@ -1,0 +1,4 @@
+﻿<resources>
+    <string name="app_name">Jam Bicara</string>
+    <string name="service_description">Membacakan waktu saat ini dalam Bahasa Indonesia ketika tombol Volume Bawah ditekan.</string>
+</resources>
